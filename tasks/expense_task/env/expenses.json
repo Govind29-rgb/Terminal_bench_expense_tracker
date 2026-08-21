@@ -1,0 +1,6 @@
+[
+  {"id": 1, "date": "2026-06-01", "description": "Uber ride to office", "amount": 24.50, "category": ""},
+  {"id": 2, "date": "2026-06-03", "description": "Whole Foods groceries", "amount": 112.80, "category": "Food"},
+  {"id": 3, "date": "2026-06-04", "description": "Monthly Netflix subscription", "amount": 15.99, "category": ""},
+  {"id": 4, "date": "2026-06-10", "description": "Shell gas station", "amount": 45.00, "category": "Transport"}
+]
